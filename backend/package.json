@@ -1,0 +1,13 @@
+{
+  "name": "custom-bridge-backend",
+  "version": "1.0.0",
+  "description": "Backend for custom bridge. Watches TokensBurned events on L1/L2 and mints on the other chain.",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "ethers": "^6.0.0"
+  }
+}
